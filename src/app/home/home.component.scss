@@ -1,0 +1,46 @@
+header {
+  display: flex;
+}
+.router {
+  background-color: #f0f0f0;
+  padding: 0.5em;
+  flex-grow: 1;
+  height: 100vh;
+  overflow: auto;
+}
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  font-size: 100%;
+  width: 15em;
+  height: 100vh;
+  overflow: auto;
+  color: #fff;
+  background-color: #286EAA;
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 1em;
+
+  .sublinks {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    margin-left: 2em;
+  }
+}
+
+button {
+  cursor: pointer;
+  border: 0.10em solid #fff;
+  border-radius: 0.5em;
+  text-align: start;
+  width: 100%;
+  padding: 0.5em;
+
+  &:hover {
+    background-color: #fff;
+    color: #286EAA;
+    font-weight: bold;
+  }
+}

@@ -1,0 +1,102 @@
+<div class="card">
+    <img src="{{imagen}}" alt="N/A">
+    <div class="info">
+    <h1><span>Nombres:</span> {{nombres}}</h1>
+    <h2><span>Apellidos:</span> {{apellidos}}</h2>
+    <h3><span>Cargo:</span> {{cargo}}</h3></div>
+    <div class="adicional">
+        <h4><span>Orden:</span> {{orden}} </h4>
+        <h4><span>Frase inspiradora:</span> {{fraseInspiradora}}</h4>
+        <!-- 
+        <h4><span>pdf:</span> <a href="" target="_blank"></a></h4> -->
+    </div>
+    <div class="editar">
+        <button class="btn-ver" (click)="showDialogVer()">Ver</button>
+        <button class="btn-actualizar" (click)="showDialogActualizar()">Actualizar</button>
+        <button class="btn-eliminar" (click)="showDialogEliminar()">Eliminar</button>
+    </div>
+</div>
+
+<p-dialog [modal]="true" [(visible)]="visibleVer" >
+    <div class="ver">
+        <div class="card">
+        <img class="img" src="{{imagen}}" alt="">
+        <div class="info">
+        <h1><span>Nombres:</span> {{nombres}}</h1>
+        <h2><span>Apellidos:</span> {{apellidos}}</h2>
+        <h3><span>Cargo:</span> {{cargo}}</h3></div>
+        <div class="adicional">
+            <h4><span>Orden:</span> {{orden}} </h4>
+            <h4 class="frase"><span>Frase inspiradora:</span> {{fraseInspiradora}}</h4>
+            <!-- <h4><span>pdf:</span> <a href="miembros-cen/alfredo-arapa.pdf" target="_blank">miembros-cen/alfredo-arapa.pdf</a></h4> -->
+        </div>
+        </div>
+
+        <!-- <div class="preview-pdf">
+        <iframe src="https://wolfganggrozo.pe/pdfs/ESTATUTO%20PP%20ID.pdf#toolbar=0&navpanes=0&scrollbar=0"  ></iframe>
+        </div>   -->
+    </div>
+
+</p-dialog>
+
+<p-dialog [modal]="true" [(visible)]="visibleActualizar" >    
+    <div class="ver">
+
+       <div class="editar-form">
+      <label>Nombres:
+        <input type="text" [(ngModel)]="miembroEdit.nombres">
+      </label>
+      <label>Apellidos:
+        <input type="text" [(ngModel)]="miembroEdit.apellidos">
+      </label>
+      <label>Cargo:
+        <input type="text" [(ngModel)]="miembroEdit.cargo">
+      </label>
+      <label>Orden:
+        <input type="number" [(ngModel)]="miembroEdit.orden">
+      </label>
+      <label>Frase inspiradora:
+        <textarea [(ngModel)]="miembroEdit.fraseInspiradora"></textarea>
+      </label>
+      <label>Imagen:
+        <input #fileInput type="file" alt="Cargar imagen" accept="image/*" (change)="onFileSelected($event)">
+      </label>
+
+      <div class="btn">
+        <button class="btn-guardar" (click)="actualizarMiembro()">Actualizar</button>
+        <button class="btn-reset" (click)="resetearFormulario()">Restablecer</button>
+        <button class="btn-cancelar">Cancelar</button>
+      </div>
+    </div>
+
+        <div class="card">
+        <img class="img" src="{{miembroEdit.imagen}}" alt="">
+        <div class="info">
+        <h1><span>Nombres: </span>{{miembroEdit.nombres}}</h1>
+        <h2><span>Apellidos: </span>{{miembroEdit.apellidos}}</h2>
+        <h3><span>Cargo: </span>{{miembroEdit.cargo}}</h3></div>
+        <div class="adicional">
+            <h4><span>Orden: </span>{{miembroEdit.orden}}</h4>
+            <h4 class="frase"><span>Frase inspiradora: </span> {{miembroEdit.fraseInspiradora}}</h4>
+            <!--             <h4><span>pdf: </span> <a href="miembros-cen/alfredo-arapa.pdf" target="_blank">miembros-cen/alfredo-arapa.pdf</a></h4>
+ -->
+        </div>
+        </div>
+        <!--         <div class="preview-pdf">
+        <iframe src="https://wolfganggrozo.pe/pdfs/ESTATUTO%20PP%20ID.pdf#toolbar=0&navpanes=0&scrollbar=0"  ></iframe>
+        </div>   -->
+
+        
+    </div>
+
+</p-dialog>
+
+<p-dialog header="¿Estás seguro de que deseas eliminar este miembro?" [modal]="true" [(visible)]="visibleEliminar" >    
+
+    
+    <div class="btn-eliminar-confirm">
+        <button class="btn-confirmar" (click)="visibleEliminar = false">Confirmar</button>
+        <button class="btn-cancelar" (click)="visibleEliminar = false">Cancelar</button>
+    </div>
+
+</p-dialog>

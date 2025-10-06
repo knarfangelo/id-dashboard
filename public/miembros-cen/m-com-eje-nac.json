@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nombres": "Bertha Cecilia",
+    "apellidos": "Azabache Miranda",
+    "cargo": "Secretaría General Nacional",
+    "imagen": "/miembros-cen/bertha-cecilia.png",
+    "orden": 1
+  },
+  {
+    "id": 2,
+    "nombres": "Gardo Antonio",
+    "apellidos": "Gómez Jiménez",
+    "cargo": "Jefe Nacional de Campaña",
+    "imagen": "/miembros-cen/gardo-antonio.png",
+    "orden": 2
+  },
+  {
+    "id": 3,
+    "nombres": "Rosa Cecilia",
+    "apellidos": "Rugel Parrales",
+    "cargo": "Secretaría de la Mujer y Familia",
+    "imagen": "/miembros-cen/rosa-cecilia.png",
+    "orden": 3
+  },
+  {
+    "id": 4,
+    "nombres": "Janet Rosario",
+    "apellidos": "Márquez Letona",
+    "cargo": "Secretaría Nacional de Gremios y Organizaciones Sociales",
+    "imagen": "/miembros-cen/janet-rosario.png",
+    "orden": 4
+  },
+  {
+    "id": 5,
+    "nombres": "Mónica Patricia",
+    "apellidos": "Mayaute Cabrejos",
+    "cargo": "Comunicaciones",
+    "imagen": "/miembros-cen/monica-patricia.png",
+    "orden": 5
+  },
+  {
+    "id": 6,
+    "nombres": "Ana Franzua",
+    "apellidos": "Rugel Oyola",
+    "cargo": "Secretaría Nacional de Planeamiento",
+    "imagen": "/miembros-cen/ana-franzua.png",
+    "orden": 6
+  },
+  {
+    "id": 7,
+    "nombres": "Fernando Daniel",
+    "apellidos": "Fasanando Rodriguez",
+    "cargo": "Secretaría Nacional de Organización",
+    "imagen": "/miembros-cen/fernando-daniel.png",
+    "orden": 7
+  },
+  {
+    "id": 8,
+    "nombres": "Alfredo",
+    "apellidos": "Arapa Chamana",
+    "cargo": "Jefe Órgano de control Interno",
+    "imagen": "/miembros-cen/alfredo-arapa.png",
+    "orden": 8
+  },
+  {
+    "id": 9,
+    "nombres": "Clever",
+    "apellidos": "Rosado Cadillo",
+    "cargo": "Secretaría General de Finanzas",
+    "imagen": "/miembros-cen/clever-rosado.png",
+    "orden": 9
+  },
+  {
+    "id": 10,
+    "nombres": "Diego Jesús",
+    "apellidos": "Pajares Andonayre",
+    "cargo": "Secretaría Nacional de Pymes y Mypes",
+    "imagen": "/miembros-cen/diego-jesus.png",
+    "orden": 10
+  }
+]

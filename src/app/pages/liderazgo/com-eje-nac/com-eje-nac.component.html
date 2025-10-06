@@ -1,0 +1,88 @@
+<main>
+<div class="titulo">
+    <h1>Comité Ejecutivo Nacional</h1>
+</div>
+<div class="buttons">
+    <button (click)="showDialogAgregar()">Agregar Miembro</button>
+    <button (click)="showDialogParrilla()">Ordenar con parrilla</button>
+    <label for="">Buscar Miembro:
+        <input type="text" name="" id="">
+    </label>
+</div>
+
+@for (m of miembros$ | async; track $index) {
+
+     <app-cardview
+      [codigo]="m.id"
+      [nombres]="m.nombres"
+      [apellidos]="m.apellidos"
+      [cargo]="m.cargo"
+      [orden]="m.orden"
+      [imagen]="m.imagen">
+    </app-cardview>
+}
+
+</main>
+
+<p-dialog [modal]="true" [(visible)]="visibleAgregar">
+
+    <div class="ver">
+
+       <div class="editar-form">
+      <label for="Codigo">Código:
+        <input type="text" [value]="crearCodigo(miembroActualizar.nombres, miembroActualizar.apellidos)" disabled>
+      </label>
+      <label>Nombres:
+        <input type="text" [(ngModel)]="miembroActualizar.nombres">
+      </label>
+      <label>Apellidos:
+        <input type="text" [(ngModel)]="miembroActualizar.apellidos">
+      </label>
+      <label>Cargo:
+        <input type="text" [(ngModel)]="miembroActualizar.cargo">
+      </label>
+      <label>Orden:
+        <input type="number" [(ngModel)]="miembroActualizar.orden">
+      </label>
+      <label>Frase inspiradora:
+        <textarea [(ngModel)]="miembroActualizar.fraseInspiradora"></textarea>
+      </label>
+      <label>Imagen:
+        <input #fileInput type="file" alt="Cargar imagen" accept="image/*" (change)="onFileSelected($event)">
+      </label>
+
+      <div class="btn">
+        <button class="btn-guardar">Guardar</button>
+        <button class="btn-reset" (click)="resetearFormulario()">Restablecer</button>
+        <button class="btn-cancelar">Cancelar</button>
+      </div>
+    </div>
+
+        <div class="card">
+        <img class="img" src="{{miembroActualizar.imagen}}" alt="">
+        <div class="info">
+        <h1><span>Nombres: </span>{{miembroActualizar.nombres}}</h1>
+        <h2><span>Apellidos: </span>{{miembroActualizar.apellidos}}</h2>
+        <h3><span>Cargo: </span>{{miembroActualizar.cargo}}</h3></div>
+        <div class="adicional">
+            <h4><span>Orden: </span>{{miembroActualizar.orden}}</h4>
+            <h4 class="frase"><span>Frase inspiradora: </span> {{miembroActualizar.fraseInspiradora}}</h4>
+            <!--             <h4><span>pdf: </span> <a href="miembros-cen/alfredo-arapa.pdf" target="_blank">miembros-cen/alfredo-arapa.pdf</a></h4>
+ -->
+        </div>
+        </div>
+        <!--         <div class="preview-pdf">
+        <iframe src="https://wolfganggrozo.pe/pdfs/ESTATUTO%20PP%20ID.pdf#toolbar=0&navpanes=0&scrollbar=0"  ></iframe>
+        </div>   -->
+
+        
+    </div>
+
+</p-dialog>
+
+
+<p-dialog [modal]="true" header="Ordenar con parrilla"
+  [transitionOptions]="'0ms'"
+[(visible)]="visibleParrilla">
+  <app-parrilla [miembros]="miembros$ | async"></app-parrilla>
+</p-dialog>

@@ -1,0 +1,134 @@
+.card {
+  font-size: 100%;
+  display: flex;
+  height: auto;
+  border: 0.15em solid #0049A4;
+  background-color: #fff;
+  border-radius: 1em;
+  color: #000;
+  align-items: stretch;
+  box-sizing: border-box;
+  padding: 0.5em;
+  gap: 1em;
+
+  img {
+    width: auto;
+    height: 6em;
+    border-radius: 1em;
+    background-color: #286EAA;
+  }
+} 
+
+.info { 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 15em;
+  overflow: hidden;
+  margin-bottom: auto;
+}
+
+.adicional {
+  max-width: 20em;
+}
+
+span {
+  font-weight: bold;
+}
+
+.editar {
+  color: #fff;
+  padding: 0.5em 1em;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  align-items: center;
+  height: auto;
+  justify-content: center;
+
+ 
+}
+button {
+  border-radius: 0.5em;
+  background-color: #286EAA;
+  cursor: pointer;
+  padding: 0.5em 1em;
+  color: #fff;
+
+  &:hover {
+    background-color: #0049A4;
+  }
+}
+.ver {
+
+  display: flex;
+  gap: 0.5em;
+  .card {
+    width: 20em;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .img {
+    width: auto;
+    height: auto;
+    margin-top: 0;
+    border-radius: 1em;
+    background-color: #286EAA;
+  }
+  .frase {
+    font-style: italic;
+    text-align: center;
+    margin: 0.5em 0;
+    height: 8em;
+    overflow: auto;
+  }
+}
+
+.preview-pdf {
+  flex: 1;
+  width: 100%;
+  height: auto;
+
+
+  iframe {
+    width: 100%;
+    height: 100%;
+    border: 0.3em solid #286EAA;
+    border-radius: 1em;
+  }
+}
+
+.editar-form{
+  display: flex;
+  flex-direction: column;
+
+  label {
+    display: flex;
+    flex-direction: column;
+    margin-top: 0.5em;
+    font-weight: bold;
+
+    input, textArea {
+      margin-top: 0.3em;
+      padding: 0.3em;
+      border: 0.1em solid #ccc;
+      border-radius: 0.5em;
+    }
+   
+  }
+}
+
+.btn-eliminar-confirm {
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+  margin-top: 1em;
+}
+
+.btn {
+  display: flex;
+  gap: 0.5em;
+  margin: 0.5em 0;
+  margin-top: auto;
+}

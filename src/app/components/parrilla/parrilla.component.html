@@ -1,0 +1,31 @@
+<div class="contenedor">
+  @for (m of miembrosEdit; track $index; let i = $index) {
+    <div class="card-contenedor">
+      <div class="flecha left" (click)="moverIzquierda(i)">
+        <i class="pi pi-chevron-left"></i>
+      </div>
+      <div class="flecha right" (click)="moverDerecha(i)">
+        <i class="pi pi-chevron-right"></i>
+      </div>
+
+      <div class="card">
+        <h1>Orden: {{ m.orden }}</h1>
+        <img [src]="m.imagen" alt="">
+        <h1>{{ m.nombres }}</h1>
+      </div>
+
+      <div class="flecha up" (click)="moverArriba(i)">
+        <i class="pi pi-chevron-up"></i>
+      </div>
+      <div class="flecha down" (click)="moverAbajo(i)">
+        <i class="pi pi-chevron-down"></i>
+      </div>
+    </div>
+  }
+</div>
+<div class="buttons">
+  <button (click)="guardarCambios()">Guardar Orden</button>
+  <button (click)="resetearOrden()">Resetear Orden</button>
+  <button (click)="naturalizarOrden()">Naturalizar el orden</button>
+  <button (click)="cerrar()">Cerrar</button>
+</div>
